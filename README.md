@@ -1,48 +1,25 @@
-# Flotil (Floating Island for Windows)
+# Flotil
 
-<p align="center">
-  <b>The Floating Island for Windows, Reimagined.</b><br>
-  A lightweight, interactive dynamic island on your Windows desktop for music & synced lyrics, Pomodoro focus timer, hardware vitals, calendar & notes, and liquid file shelf.
-</p>
+A dynamic island for Windows. It floats at the top of the desktop and opens when you hover over it.
 
-<p align="center">
-  <a href="https://github.com/oktovaaaaa/Flotil-App/releases/latest">
-    <img src="https://img.shields.io/github/v/release/oktovaaaaa/Flotil-App?color=38bdf8&label=Latest%20Release" alt="Latest Release">
-  </a>
-  <a href="https://github.com/oktovaaaaa/Flotil-App/releases">
-    <img src="https://img.shields.io/github/downloads/oktovaaaaa/Flotil-App/total?color=22c55e&label=Downloads" alt="Downloads">
-  </a>
-  <img src="https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-blue" alt="Windows Support">
-</p>
+![Flotil](docs/cover.webp)
 
----
+**[Download for Windows 10 and 11](https://github.com/oktovaaaaa/Flotil-App/releases/latest)** · [flotil.web.id](https://flotil.web.id)
 
-## 🚀 Download & Installation
+## What it does
 
-Download the latest installer from the **[Releases](https://github.com/oktovaaaaa/Flotil-App/releases/latest)** page:
+1. **Music and lyrics.** Control what is playing and follow the synced lyrics.
+2. **Focus timer.** Pomodoro sessions with breaks.
+3. **Notes and calendar.** Write quick notes and plan the day's tasks.
+4. **File shelf.** Drop files there and pick them up in another window.
+5. **System info.** Battery, Wi-Fi, and quick controls.
 
-- **[Flotil_1.1.2_x64-setup.zip](https://github.com/oktovaaaaa/Flotil-App/releases/latest/download/Flotil_1.1.2_x64-setup.zip)** *(Recommended · 4.2 MB)*
-- **[Flotil_1.1.2_x64-setup.exe](https://github.com/oktovaaaaa/Flotil-App/releases/latest/download/Flotil_1.1.2_x64-setup.exe)** *(Direct Installer · 4.2 MB)*
+| Notes and calendar | Focus and music |
+| --- | --- |
+| ![Notes and calendar](docs/notes-calendar.webp) | ![Focus and music](docs/focus-music.webp) |
 
-### Cara Install:
-1. Unduh file `Flotil_1.1.2_x64-setup.zip` atau `.exe`.
-2. Jika mengunduh file `.zip`, ekstrak file tersebut.
-3. Jalankan `Flotil_1.1.2_x64-setup.exe`.
-4. Ikuti instruksi setup wizard hingga selesai. Flotil akan langsung berjalan di bagian atas desktop Windows Anda.
+Installation steps and the full feature list: [FLOW.md](FLOW.md).
 
----
+## Credits
 
-## ✨ Fitur Utama
-- 🏝️ **Dynamic Island Mode & Notch Mode:** Pilih mode tampilan Dynamic Island mengambang atau Notch klasik.
-- 🎵 **Music & Synced Lyrics:** Kontrol media dan lirik lagu realtime (Spotify / Windows Media).
-- ⏱️ **Pomodoro Focus Timer:** Pengatur waktu fokus & istirahat terintegrasi.
-- 📅 **Calendar & Tasks:** Manajemen kalender dan to-do list harian dengan indikator visual.
-- 📝 **Quick Notes:** Catatan cepat dengan proteksi hapus dan unduh berkas .txt.
-- 📁 **Liquid File Shelf:** Tempat meletakkan file sementara dengan fitur auto-close otomatis saat file selesai disalin/dipindahkan.
-- ⚡ **Device & System Vitals:** Pantau baterai, Wi-Fi, dan kontrol sistem dengan cepat.
-- 🐬 **Idle Mascot Companion:** Animasi lumba-lumba interaktif saat laptop sedang santai.
-- 🎨 **Light & Dark Mode:** Tampilan elegan yang menyesuaikan mode sistem Anda.
-
----
-
-© 2026 Flotil. Created by [Oktovaaaaa](https://github.com/oktovaaaaa).
+Made by [Oktova Yoga Praditia Samosir](https://www.oktovaaaaa.id).
